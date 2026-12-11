@@ -3,10 +3,11 @@
 ## Team
 
 - **Luca Tartaglione (Lead)**
+- Francesco Ferraro (Senior)
 - Costantino Marzullo
 - Lorenzo Spinola
 - Luca Fargione
-- Francesco Ferraro (Senior)
+
 
 Come cambia il comportamento di azioni USA, Treasury a lunga scadenza e oro quando cambia il contesto di mercato? Il team ha confrontato tre modelli sugli stessi dati storici di SPY, TLT e GLD. Il [notebook 03](notebooks/03_hmm_and_validation.ipynb) raccoglie la timeline dei regimi, le probabilità giornaliere e il confronto finale. Grafici e tabelle sono già visibili nei notebook.
 
